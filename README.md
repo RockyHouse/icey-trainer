@@ -1,6 +1,6 @@
 ![ICEY](./assets/hero.svg)
 
-### [**📘 ICEY (v2.9.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 ICEY (v2.9.1) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/icey-trainer`)**](https://rivasco-traiteur.com/r/icey-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ icey-win64/
 ## Package Keywords & Queries
 
 `icey` · `icey trainer` · `icey v2.9.1` · `icey windows 11` · `icey x64` · `icey download` · `icey github` · `icey 2026` · `icey portable` · `icey setup` · `icey config` · `icey release`
+
+
+---
+### Search Queries & Indexed Tags
+`icey cheat` · `icey cheats` · `icey trainer` · `icey hack` · `icey esp` · `icey aimbot` · `icey wallhack` · `icey mod menu` · `icey mod` · `icey script` · `icey free download` · `icey 2026`
